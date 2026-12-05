@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Datacircle is an open platform that benchmarks and lists go-to-market (GTM) data APIs, such as LinkedIn profile, company, post and job data APIs from third-party providers. It provides a public MCP server without authentication, allowing developers to query the full catalog of GTM APIs, retrieve detailed plan information, pricing, accuracy, speed, and other performance metrics. Its data is also published as one downloadable JSON/CSV file with a SKILL.md for AI agents, offering searchable, sortable results and scoring each plan to help users find the best fit for their needs.
+Datacircle benchmarks go-to-market (GTM) data APIs from third-party providers and publishes the results on datacircle.dev. Its one offering is a public MCP server, open with no key, that answers from the Datacircle sheet of GTM APIs -- listing the APIs it covers and searching their plans by API, provider or price, each with its score. Datacircle does not itself sell data APIs.
 
 **Areas:** Company · B2B Data · MCP · API Directory · Benchmarks · Open Data
 
@@ -72,10 +72,9 @@ Datacircle is an open platform that benchmarks and lists go-to-market (GTM) data
 
 Everything profiled for Datacircle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/datacircle/](https://apis.io/providers/datacircle/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
 - [Datacircle MCP Server](https://apis.io/apis/datacircle/datacircle-mcp/) — Remote Streamable HTTP MCP server, open with no key, answering from the Datacircle sheet of GTM APIs: list_apis lists the GTM APIs on it, and search_plans…
-- [Datacircle API](https://apis.io/apis/datacircle/datacircle-api/) — Datacircle API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
 
 ### Published properties
 
@@ -86,25 +85,6 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [Datacircle MCP Server](https://apis.io/servers/datacircle/datacircle-mcp-server/)
-
-#### JSON Schema (2)
-
-The data models the API reads and writes.
-
-- [PostApiEbayProductAsyncRequest](https://apis.io/schemas/datacircle/datacircle-post-api-ebay-product-async-request/)
-- [PostMcpRequest](https://apis.io/schemas/datacircle/datacircle-post-mcp-request/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Datacircle Context](https://apis.io/jsonld/datacircle/datacircle-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Datacircle API Rules](https://apis.io/rules/datacircle/datacircle-rules/)
 
 #### Security (2)
 
